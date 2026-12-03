@@ -1168,7 +1168,7 @@ std::unordered_map<MiscRegIndex, TlbiOp64::TlbiFunc> TlbiOp64::tlbiOps = {
                 tc, value,
                 securityStateAtEL(tc, translationEl(regime)), // secure
                 regime,                                       // regime
-                shareable,                                    // shareable
+                false,                                        // shareable
                 true,   // last level only
                 attrs); // attrs
         }
